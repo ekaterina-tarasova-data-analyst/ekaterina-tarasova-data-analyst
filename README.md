@@ -1,6 +1,7 @@
 ## Hi there, I am Ekaterina 👋
 
 I'm a data analyst with a degree in finance 
+
 I'm interested in a product analyst role and actively looking for work.
 
 
@@ -48,6 +49,7 @@ to influence **product development through analytical conclusions**.
 ## Здравствуйте, меня зовут Екатерина 👋
 
 Я аналитик данных с образованием в сфере финансов
+
 Активно ищу позицию продуктового аналитика
 
 
